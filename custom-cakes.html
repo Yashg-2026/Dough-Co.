@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Custom Cakes | Dough &amp; Co.</title>
+<meta name="description" content="Order a custom birthday or celebration cake from Dough &amp; Co. in Bisheshwarganj, Bahraich.">
+<meta name="theme-color" content="#F7E7A9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🥐%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Source+Serif+4:opsz,wght@8..60,400..600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="custom-cakes">
+<div id="top"></div>
+<main id="main">
+
+<section class="ph">
+  <div class="wrap">
+    <h1>Custom cakes</h1>
+    <p>Birthdays, anniversaries and every celebration in between.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap two">
+    <div>
+      <h2>Tell us about your cake</h2>
+      <form class="form" data-wa="Hello Dough &amp; Co.! I'd like to order a custom cake.">
+        <label>Your name<input name="name" data-l="Name" required autocomplete="name"></label>
+        <label>Occasion
+          <select name="occ" data-l="Occasion">
+            <option>Birthday</option><option>Anniversary</option><option>Wedding</option><option>Other</option>
+          </select>
+        </label>
+        <label>Flavour
+          <select name="fl" data-l="Flavour">
+            <option>Chocolate truffle</option><option>Black forest</option><option>Pineapple</option><option>Butterscotch</option><option>Red velvet</option><option>Other (tell us in notes)</option>
+          </select>
+        </label>
+        <label>Size
+          <select name="sz" data-l="Size">
+            <option>500 g</option><option>1 kg</option><option>1.5 kg</option><option>2 kg or more</option>
+          </select>
+        </label>
+        <label>Needed on<input type="date" name="dt" data-l="Needed on" required></label>
+        <label>Message on the cake<input name="msg" data-l="Message on cake" placeholder="Happy Birthday Riya"></label>
+        <label>Delivery or pickup
+          <select name="mode" data-l="Delivery or pickup">
+            <option>Home delivery</option><option>Pickup from the bakery</option>
+          </select>
+        </label>
+        <label class="chk"><input type="checkbox" name="egg" data-l="Eggless"> I need an eggless cake</label>
+        <label>Design ideas and notes<textarea name="notes" data-l="Notes" rows="4" placeholder="Colours, theme, toppers, allergies…"></textarea></label>
+        <button class="btn" type="submit">Send on WhatsApp</button>
+      </form>
+    </div>
+    <div>
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li>Fill in the form and send it to us on WhatsApp.</li>
+        <li>We reply with the price and design, and you can share a reference photo.</li>
+        <li>Pick up your cake, or we deliver it fresh to your door.</li>
+      </ol>
+      <details><summary>How early should I order?</summary><p>Please order at least two days ahead. For last-minute needs, message us and we will tell you what is possible.</p></details>
+      <details><summary>How is the price decided?</summary><p>It depends on flavour, size and design. We confirm the final price on WhatsApp before we start.</p></details>
+      <details><summary>Do you deliver?</summary><p>Yes, within <span data-b="deliveryKm"></span> km of the bakery. Further than that, you can pick up from us.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer id="foot"></footer>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

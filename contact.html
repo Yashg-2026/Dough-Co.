@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | Dough &amp; Co.</title>
+<meta name="description" content="Address, opening hours and delivery area for Dough &amp; Co. in Bisheshwarganj, Bahraich.">
+<meta name="theme-color" content="#F7E7A9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🥐%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Source+Serif+4:opsz,wght@8..60,400..600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+<div id="top"></div>
+<main id="main">
+
+<section class="ph">
+  <div class="wrap">
+    <h1>Contact</h1>
+    <p>Visit us, or message us on WhatsApp.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap two">
+    <dl>
+      <div><dt>Find us</dt><dd><span data-b="address"></span><br><a data-map target="_blank" rel="noopener" href="#">Open in Google Maps</a></dd></div>
+      <div><dt>Hours</dt><dd>Every day, <span data-b="hours"></span><br><span data-b="status"></span></dd></div>
+      <div><dt>Home delivery</dt><dd>Within <span data-b="deliveryKm"></span> km of the bakery. Minimum order ₹<span data-b="minOrder"></span>.</dd></div>
+      <div data-if="phone"><dt>Call</dt><dd><a data-tel data-b="phone" href="#"></a></dd></div>
+      <div data-if="email"><dt>Email</dt><dd data-b="email"></dd></div>
+      <div><a class="btn" data-wa-link href="#">Order on WhatsApp</a></div>
+    </dl>
+    <div>
+      <h2>Send us a message</h2>
+      <form class="form" data-wa="Hello Dough &amp; Co.! I have a question.">
+        <label>Your name<input name="name" data-l="Name" required autocomplete="name"></label>
+        <label>Your message<textarea name="msg" data-l="Message" rows="5" required></textarea></label>
+        <button class="btn" type="submit">Send on WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer id="foot"></footer>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
