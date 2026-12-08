@@ -15,7 +15,7 @@ const GALLERY = [];
 
 // Menu: [category, name, size, price(₹), description, bestseller(1/0), optional photo path]
 const MENU = [
-  ["Cakes","Chocolate Truffle Cake","500 g",450,"Dark chocolate sponge layered with silky ganache.",1,"images/chocolate-truffle-cake.jpg"],
+  ["Cakes","Chocolate Truffle Cake","500 g",450,"Dark chocolate sponge layered with silky ganache.",1,"images/Chocolate-truffle-cake.jpg"],
   ["Cakes","Black Forest Cake","500 g",420,"Chocolate sponge, whipped cream and cherries.",0,"images/Black-forest-cake.jpg"],
   ["Cakes","Pineapple Cake","500 g",380,"Light vanilla sponge with fresh cream and pineapple.",0,"images/Pineapple-cake.jpg"],
   ["Cakes","Butterscotch Cake","500 g",400,"Soft sponge with butterscotch cream and crunchy praline.",0,"images/Butterscotch-cake.jpg"],
