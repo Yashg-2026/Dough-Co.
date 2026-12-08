@@ -26,7 +26,7 @@ const MENU = [
   ["Breads","Milk Bread","400 g",45,"Soft sandwich loaf, baked fresh every day.",1,"images/Milk-bread.jpg"],
   ["Breads","Whole Wheat Bread","400 g",55,"A wholesome loaf with a hearty crumb.",0,"images/Whole-wheat-bread.jpg"],
   ["Breads","Multigrain Bread","400 g",70,"Seeds and grains for extra bite.",0,"images/Multigrain-bread.jpg"],
-  ["Breads","Pav","6 pieces",30,"Soft pav for bhaji and vada pav.",0,"images/pav.jpg"],
+  ["Breads","Pav","6 pieces",30,"Soft pav for bhaji and vada pav.",0,"images/Pav.jpg"],
   ["Cookies","Choco Chip Cookies","200 g",100,"Crisp edges, soft centre, plenty of chocolate.",1,"images/Choco-chip-cookies.jpg"],
   ["Cookies","Butter Cookies","200 g",80,"Classic, crumbly and buttery.",0,"images/Butter-cookies.jpg"],
   ["Cookies","Oats & Jaggery Cookies","200 g",110,"Crunchy oat cookies sweetened with jaggery.",0,"images/Oats-jaggery-cookies.jpg"],
