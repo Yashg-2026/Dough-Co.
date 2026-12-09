@@ -29,10 +29,10 @@ const MENU = [
   ["Breads","Pav","6 pieces",30,"Soft pav for bhaji and vada pav.",0,"images/Pav.jpg"],
   ["Cookies","Choco Chip Cookies","200 g",100,"Crisp edges, soft centre, plenty of chocolate.",1,"images/Choco-chip-cookies.jpg"],
   ["Cookies","Butter Cookies","200 g",80,"Classic, crumbly and buttery.",0,"images/Butter-cookies.jpg"],
-  ["Cookies","Oats & Jaggery Cookies","200 g",110,"Crunchy oat cookies sweetened with jaggery.",0,"images/Oats-jaggery-cookies.jpg"],
+  ["Cookies","Oats & Jaggery Cookies","200 g",110,"Crunchy oat cookies sweetened with jaggery.",0,"images/oats-jaggery-cookies.jpg"],
   ["Cookies","Cashew Cookies","200 g",120,"Short, buttery cookies loaded with cashew.",0,"images/Cashew-cookies.jpg"],
   ["Patties","Veg Patty","1 piece",20,"Flaky pastry with a spiced vegetable filling.",1,"images/Veg-patty.jpg"],
   ["Patties","Paneer Patty","1 piece",30,"Flaky pastry with spiced paneer.",0,"images/Panner-patty.jpg"],
   ["Patties","Cheese Corn Patty","1 piece",35,"Sweet corn and melted cheese.",0,"images/Cheese-corn-patty.jpg"],
-  ["Patties","Chilli Cheese Patty","1 piece",35,"Cheese with a green chilli kick.",0,"images/Chilli-cheese-patty.jpg"]
+  ["Patties","Chilli Cheese Patty","1 piece",35,"Cheese with a green chilli kick.",0,"images/chilli-cheese-patty.jpg"]
 ];
